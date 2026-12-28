@@ -1,0 +1,1 @@
+This site uses three.js (MIT, threejs.org), meshoptimizer (MIT, Arseny Kapoulkine), Lenis (MIT, darkroom.engineering) and the fonts Archivo, Big Shoulders Display and JetBrains Mono (SIL Open Font License). Studio light: Poly Haven (CC0).
